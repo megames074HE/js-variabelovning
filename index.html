@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f4f4f4;
+    }
+    article {
+        max-width: 600px;
+        margin: auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    p {
+      font-size: 18px;
+    }
+  </style>
+  <title>Övning - Variabler</title>
+</head>
+<body>
+    <article>
+  <h2>Interaktiv Spelarprofil</h2>
+<p>Klicka på knappen för att hämta spelardatan från datorns minne!</p>
+
+<!-- Knappen ropar på paketets (funktionens) namn -->
+<button onclick='laddaProfil()'>Ladda Spelare</button>
+
+<p>Namn: <strong id='playerName'>[Väntar på klick...]</strong></p>
+<p>Ålder: <strong id='playerAge'>[Väntar på klick...]</strong></p>
+<p>Favoritspel: <strong id='playerGame'>[Väntar på klick...]</strong></p>
+</article>
+<script>
+    // Vi skapar ett 'paket' med instruktioner som heter laddaProfil
+    function laddaProfil() {
+        
+        // 1. Skapa variabler och ge dem värden
+        let namn = 'Mees'; // Ändra till ditt eget namn!
+        let alder = 19; // Ändra till din egen ålder!
+        let favoritspel = 'Minecraft'; // Ändra till ditt favoritspel!
+
+        // 2. Skriv ut spelarens namn på webbsidan
+        document.getElementById('playerName').textContent = namn;
+        /*
+        ********************************************************
+        DIN UPPGIFT:
+        Gör likadant för ålder och favoritspel!
+        Skriv din kod här nedanför. Tänk på att din kod MÅSTE
+        skrivas innanför funktionens avslutande måsvinge }
+        för att den ska köras när man klickar på knappen.
+        ********************************************************
+        */
+        
+        // SKRIV DIN KOD HÄR NEDANFÖR:
+        document.getElementById('playerAge').textContent = alder;
+        document.getElementById('playerGame').textContent = favoritspel;
+
+    } // Här slutar funktionen laddaProfil
+</script>
+</body>
+</html>
